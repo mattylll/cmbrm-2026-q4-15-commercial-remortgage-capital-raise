@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mattylll.github.io/cmbrm-2026-q4-15-commercial-remortgage-capital-raise/sitemap.xml
